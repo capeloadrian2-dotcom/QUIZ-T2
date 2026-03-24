@@ -1,0 +1,203 @@
+<div id="q2wrap" style="font-family: Arial, sans-serif; background-color: #0d1b2a; border-radius: 12px; padding: 40px 44px 44px; max-width: 860px; margin: 0 auto; color: #e8e8e8;">
+
+  <!-- Header -->
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+    <div style="background-color:#2a6496; border-radius:8px; padding:8px 16px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#ffffff;">Unidad 2</span>
+    </div>
+    <span style="font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#4a6680;">Quiz de Autoaprendizaje</span>
+  </div>
+
+  <h2 style="font-family: Georgia, serif; font-size:32px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0; line-height:1.2;">El Conductor Profesional: <em style="color:#e88c30; font-style:italic;">Ética y Responsabilidad</em></h2>
+  <p style="font-size:14px; color:#7a9ab5; margin:0 0 32px 0;">6 preguntas · Variedad de formatos · Retroalimentación inmediata</p>
+
+  <!-- Progress bar -->
+  <div style="background-color:#111f30; border-radius:50px; height:6px; margin-bottom:32px; overflow:hidden;">
+    <div id="q2progress" style="background-color:#2a6496; height:6px; width:0%; border-radius:50px; transition:width 0.4s ease;"></div>
+  </div>
+
+  <!-- ===== PREGUNTA 1: Opción múltiple ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:24px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2a8fd4; margin:0 0 10px 0;">Pregunta 1 de 6 · Opción Múltiple</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 20px 0; line-height:1.6;">¿Cuáles son las tres áreas de competencia que debe reunir un conductor profesional tipo E de excelencia?</p>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button onclick="q2check(1,'B','A')" id="q2p1A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Velocidad, resistencia física y conocimiento de rutas</button>
+        <button onclick="q2check(1,'B','B')" id="q2p1B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Conocimiento técnico, habilidades operativas y actitudes profesionales</button>
+        <button onclick="q2check(1,'B','C')" id="q2p1C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Mecánica avanzada, idiomas y relaciones públicas</button>
+        <button onclick="q2check(1,'B','D')" id="q2p1D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Fuerza física, experiencia en ruta y documentación</button>
+      </div>
+      <div id="q2fb1" style="display:none; margin-top:16px; background-color:#0f1e2e; border-left:4px solid #2a6496; border-radius:0 8px 8px 0; padding:14px 18px;">
+        <p id="q2fb1t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 2: Verdadero/Falso ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:24px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2a8fd4; margin:0 0 10px 0;">Pregunta 2 de 6 · Verdadero o Falso</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 20px 0; line-height:1.6;">Según el Art. 128 del COIP, omitir el socorro a una persona herida en un accidente de tránsito <strong style="color:#f0f0f0;">solo constituye delito si el conductor fue el causante</strong> del accidente.</p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <button onclick="q2check(2,'F','A')" id="q2p2A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 28px; color:#c8d6e5; font-size:14px; font-weight:700; cursor:pointer;">✓ Verdadero</button>
+        <button onclick="q2check(2,'F','B')" id="q2p2B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 28px; color:#c8d6e5; font-size:14px; font-weight:700; cursor:pointer;">✗ Falso</button>
+      </div>
+      <div id="q2fb2" style="display:none; margin-top:16px; background-color:#0f1e2e; border-left:4px solid #2a6496; border-radius:0 8px 8px 0; padding:14px 18px;">
+        <p id="q2fb2t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 3: Escenario / caso práctico ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:24px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2a8fd4; margin:0 0 10px 0;">Pregunta 3 de 6 · Caso Práctico</p>
+      <div style="background-color:#0a1520; border-radius:8px; padding:14px 18px; margin-bottom:18px; border-left:3px solid #e88c30;">
+        <p style="font-size:13px; color:#b0bec5; margin:0; line-height:1.6;"><strong style="color:#e88c30;">Escenario:</strong> Un conductor tipo E lleva ya 9 horas trabajando. Su empresa le exige salir inmediatamente a una nueva ruta de 6 horas. ¿Cuál es la acción correcta?</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button onclick="q2check(3,'C','A')" id="q2p3A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Salir de inmediato para no perder el trabajo</button>
+        <button onclick="q2check(3,'C','B')" id="q2p3B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Salir, pero reduciendo la velocidad como precaución</button>
+        <button onclick="q2check(3,'C','C')" id="q2p3C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Negarse, pues la normativa ANT limita los tiempos de conducción para proteger la seguridad vial</button>
+        <button onclick="q2check(3,'C','D')" id="q2p3D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Negarse sin dar explicación y retirarse del trabajo</button>
+      </div>
+      <div id="q2fb3" style="display:none; margin-top:16px; background-color:#0f1e2e; border-left:4px solid #2a6496; border-radius:0 8px 8px 0; padding:14px 18px;">
+        <p id="q2fb3t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 4: Verdadero/Falso ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:24px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2a8fd4; margin:0 0 10px 0;">Pregunta 4 de 6 · Verdadero o Falso</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 20px 0; line-height:1.6;">La responsabilidad civil del conductor surge únicamente cuando existe una sentencia penal en su contra por delito de tránsito.</p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <button onclick="q2check(4,'F','A')" id="q2p4A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 28px; color:#c8d6e5; font-size:14px; font-weight:700; cursor:pointer;">✓ Verdadero</button>
+        <button onclick="q2check(4,'F','B')" id="q2p4B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 28px; color:#c8d6e5; font-size:14px; font-weight:700; cursor:pointer;">✗ Falso</button>
+      </div>
+      <div id="q2fb4" style="display:none; margin-top:16px; background-color:#0f1e2e; border-left:4px solid #2a6496; border-radius:0 8px 8px 0; padding:14px 18px;">
+        <p id="q2fb4t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 5: Identificar la conducta ética ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:24px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2a8fd4; margin:0 0 10px 0;">Pregunta 5 de 6 · Identifica la conducta correcta</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 6px 0; line-height:1.6;">¿Cuál de estas acciones <strong style="color:#e88c30;">SÍ corresponde</strong> a la ética profesional de un conductor tipo E?</p>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button onclick="q2check(5,'A','A')" id="q2p5A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Reportar cualquier falla mecánica antes de salir, aunque implique retrasar la entrega</button>
+        <button onclick="q2check(5,'A','B')" id="q2p5B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Respetar las normas de tránsito solo cuando hay controles policiales visibles</button>
+        <button onclick="q2check(5,'A','C')" id="q2p5C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Aceptar carga sin documentos si el pago es mayor al habitual</button>
+        <button onclick="q2check(5,'A','D')" id="q2p5D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Conducir bajo efectos de medicamentos si la dosis es baja</button>
+      </div>
+      <div id="q2fb5" style="display:none; margin-top:16px; background-color:#0f1e2e; border-left:4px solid #2a6496; border-radius:0 8px 8px 0; padding:14px 18px;">
+        <p id="q2fb5t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PREGUNTA 6: Opción múltiple (derechos laborales) ===== -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:24px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#2a8fd4; margin:0 0 10px 0;">Pregunta 6 de 6 · Opción Múltiple</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 20px 0; line-height:1.6;">Según la normativa laboral y de la ANT, ¿en qué situación puede el conductor tipo E negarse legítimamente a salir a una ruta?</p>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button onclick="q2check(6,'D','A')" id="q2p6A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Cuando el destino le parece inconveniente por la distancia</button>
+        <button onclick="q2check(6,'D','B')" id="q2p6B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Cuando no conoce bien la ruta asignada</button>
+        <button onclick="q2check(6,'D','C')" id="q2p6C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Cuando la empresa no le ha pagado horas extra del día anterior</button>
+        <button onclick="q2check(6,'D','D')" id="q2p6D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:12px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Cuando detecta una falla mecánica o condición insegura en el vehículo antes de la salida</button>
+      </div>
+      <div id="q2fb6" style="display:none; margin-top:16px; background-color:#0f1e2e; border-left:4px solid #2a6496; border-radius:0 8px 8px 0; padding:14px 18px;">
+        <p id="q2fb6t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resultado final -->
+  <div id="q2result" style="display:none; background-color:#111f30; border:2px solid #2a6496; border-radius:12px; padding:28px; text-align:center;">
+    <p style="font-size:14px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#2a8fd4; margin:0 0 8px 0;">Resultado Final</p>
+    <p id="q2score" style="font-family:Georgia,serif; font-size:40px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0;"></p>
+    <p id="q2msg" style="font-size:15px; color:#8fafc8; margin:0 0 20px 0;"></p>
+    <button onclick="q2reset()" style="background-color:#2a6496; border:none; border-radius:8px; padding:12px 32px; color:#ffffff; font-size:14px; font-weight:700; cursor:pointer;">↺ Intentar de nuevo</button>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var q2answers = {
+    1: { correct:'B', msgs: { right:'¡Correcto! El compendio define tres áreas: conocimiento técnico (normativa, mecánica), habilidades operativas (manejo, rutas) y actitudes profesionales (ética, responsabilidad).', wrong:'Incorrecto. Las tres áreas del perfil profesional son: conocimiento técnico, habilidades operativas y actitudes profesionales.' }},
+    2: { correct:'B', msgs: { right:'¡Correcto! El Art. 128 del COIP establece que omitir socorro es delito INDEPENDIENTEMENTE de si el conductor fue o no el causante del accidente.', wrong:'Incorrecto. El Art. 128 del COIP penaliza la omisión de socorro sin importar si el conductor fue causante. Todo conductor tiene obligación legal de detenerse y auxiliar.' }},
+    3: { correct:'C', msgs: { right:'¡Correcto! El conductor tiene derecho a negarse a conducir más horas de las permitidas por la ANT. Debe comunicarlo formalmente a la empresa, invocando la normativa vigente.', wrong:'Incorrecto. La normativa de la ANT limita los tiempos de conducción. El conductor tiene el derecho y la obligación de negarse a conducir más horas de las permitidas.' }},
+    4: { correct:'B', msgs: { right:'¡Correcto! La responsabilidad civil surge por causar daños materiales a terceros por acción u omisión, sin necesidad de sentencia penal previa. Son procesos independientes.', wrong:'Incorrecto. La responsabilidad civil es INDEPENDIENTE de la penal. Surge cuando se causan daños materiales, sin necesidad de una condena penal.' }},
+    5: { correct:'A', msgs: { right:'¡Correcto! Reportar fallas mecánicas antes de salir es una obligación ética y legal del conductor, aunque implique demoras en la entrega.', wrong:'Incorrecto. La única conducta ética es reportar fallas mecánicas. La ética profesional exige actuar con honestidad y seguridad siempre, no solo cuando hay control.' }},
+    6: { correct:'D', msgs: { right:'¡Correcto! Detectar una falla mecánica o condición insegura es una razón legítima y obligatoria para no salir. El conductor debe reportarlo formalmente.', wrong:'Incorrecto. La única causa legítima y protegida por la normativa es detectar una falla mecánica o condición insegura del vehículo.' }}
+  };
+
+  var q2scores = 0;
+  var q2answered = {};
+
+  window.q2check = function(q, correct, chosen) {
+    if (q2answered[q]) return;
+    q2answered[q] = true;
+    var data = q2answers[q];
+    var isCorrect = (chosen === data.correct);
+    if (isCorrect) q2scores++;
+
+    ['A','B','C','D'].forEach(function(o){
+      var btn = document.getElementById('q2p'+q+o);
+      if (!btn) return;
+      btn.style.cursor = 'default';
+      if (o === data.correct) {
+        btn.style.backgroundColor = '#0d3322';
+        btn.style.borderColor = '#27ae60';
+        btn.style.color = '#2ecc71';
+      } else if (o === chosen && !isCorrect) {
+        btn.style.backgroundColor = '#3a1010';
+        btn.style.borderColor = '#c0392b';
+        btn.style.color = '#e74c3c';
+      }
+    });
+
+    var fb = document.getElementById('q2fb'+q);
+    var fbt = document.getElementById('q2fb'+q+'t');
+    fb.style.display = 'block';
+    fb.style.borderLeftColor = isCorrect ? '#27ae60' : '#c0392b';
+    fbt.style.color = isCorrect ? '#7ecfa0' : '#e08080';
+    fbt.innerHTML = (isCorrect ? '✅ ' : '❌ ') + data.msgs[isCorrect ? 'right' : 'wrong'];
+
+    var pct = (Object.keys(q2answered).length / 6) * 100;
+    document.getElementById('q2progress').style.width = pct + '%';
+
+    if (Object.keys(q2answered).length === 6) {
+      setTimeout(function(){
+        document.getElementById('q2result').style.display = 'block';
+        document.getElementById('q2score').textContent = q2scores + ' / 6';
+        var pct2 = (q2scores/6)*100;
+        document.getElementById('q2msg').textContent = pct2===100 ? '🏆 ¡Excelente! Conoces a fondo la ética y responsabilidad profesional.' : pct2>=67 ? '👍 Buen resultado. Revisa los escenarios donde fallaste.' : '📖 Repasa la Unidad 2 con atención a los casos prácticos.';
+      }, 600);
+    }
+  };
+
+  window.q2reset = function() {
+    q2scores = 0; q2answered = {};
+    document.getElementById('q2progress').style.width = '0%';
+    document.getElementById('q2result').style.display = 'none';
+    for (var q=1; q<=6; q++) {
+      var fb = document.getElementById('q2fb'+q);
+      if (fb) fb.style.display = 'none';
+      ['A','B','C','D'].forEach(function(o){
+        var btn = document.getElementById('q2p'+q+o);
+        if (!btn) return;
+        btn.style.backgroundColor = '#1a2e42';
+        btn.style.borderColor = '#2c4260';
+        btn.style.color = '#c8d6e5';
+        btn.style.cursor = 'pointer';
+      });
+    }
+  };
+})();
+</script>
